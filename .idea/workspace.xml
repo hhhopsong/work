@@ -5,16 +5,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="27fefdc7-2ef4-4931-90a2-e41a0ed3b5c9" name="更改" comment="upupup">
-      <change afterPath="$PROJECT_DIR$/Meteorological/p6-次季节-大论文/02_prepare_predictand.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Meteorological/p6-次季节-大论文/局地环流-次季节回归-局地.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Meteorological/p6-次季节-大论文/局地环流-次季节回归-局地同期.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Meteorological/p6-次季节-大论文/局地环流-次季节回归-局地热力诊断.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Meteorological/p6-次季节-大论文/局地环流-次季节回归-局地热力诊断时间线图.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Meteorological/p6-次季节-大论文/局地环流-次季节回归-局地辐射通量诊断时间线图.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Meteorological/p6-次季节-大论文/局地环流-次季节回归-局地热力诊断时间线图_修正版.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Meteorological/p6-次季节-大论文/局地环流-次季节回归-局地辐射通量诊断时间线图_修正版.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Meteorological/p6-次季节-大论文/局地环流-次季节回归-全球.py" beforeDir="false" afterPath="$PROJECT_DIR$/Meteorological/p6-次季节-大论文/局地环流-次季节回归-全球.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Meteorological/p6-次季节-大论文/逐日EHCI功率谱绘图-合成.py" beforeDir="false" afterPath="$PROJECT_DIR$/Meteorological/p6-次季节-大论文/逐日EHCI功率谱绘图-合成.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Meteorological/p4/数据下载.py" beforeDir="false" afterPath="$PROJECT_DIR$/Meteorological/p4/数据下载.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Meteorological/p4/逐日多变量数据读取.py" beforeDir="false" afterPath="$PROJECT_DIR$/Meteorological/p4/逐日多变量数据读取.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -27,7 +22,7 @@
     </persistenceIdMap>
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="1692" />
+    <option name="cachedIndexableFilesCount" value="1713" />
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -50,23 +45,23 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.000000000000073" />
-      <entry key="MS500" value="1.002358360530247" />
-      <entry key="S2" value="1.2203700394767925" />
-      <entry key="S5" value="1.5460859712159538" />
-      <entry key="S10" value="1.7389762994954263" />
-      <entry key="S30" value="1.9040868864621612" />
-      <entry key="S60" value="1.950834836584231" />
-      <entry key="M2" value="1.975107602567138" />
-      <entry key="M5" value="1.9899676818458047" />
-      <entry key="M10" value="1.994971196490534" />
-      <entry key="M15" value="1.9966446481545452" />
-      <entry key="M30" value="1.9983209983269752" />
-      <entry key="H1" value="1.999754208786759" />
-      <entry key="H2" value="2.05835177978007" />
-      <entry key="H4" value="2.7361362871428723" />
-      <entry key="D1" value="15.843080106231207" />
-      <entry key="W1" value="34.485812577296834" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0" />
+      <entry key="S30" value="1.0" />
+      <entry key="S60" value="1.0" />
+      <entry key="M2" value="1.0" />
+      <entry key="M5" value="1.0" />
+      <entry key="M10" value="1.0" />
+      <entry key="M15" value="1.0" />
+      <entry key="M30" value="1.0" />
+      <entry key="H1" value="1.0" />
+      <entry key="H2" value="1.0000000003744034" />
+      <entry key="H4" value="1.0000454900054645" />
+      <entry key="D1" value="3.6014536254532596" />
+      <entry key="W1" value="28.711442982862277" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -76,35 +71,35 @@
       <entry key="S10" value="0.0" />
       <entry key="S30" value="0.0" />
       <entry key="S60" value="0.0" />
-      <entry key="M2" value="4.655376324804392E-177" />
-      <entry key="M5" value="2.9321211961790852E-71" />
-      <entry key="M10" value="5.4149064591912236E-36" />
-      <entry key="M15" value="3.0836184759827692E-24" />
-      <entry key="M30" value="1.7560234838929321E-12" />
-      <entry key="H1" value="1.3251511943593158E-6" />
-      <entry key="H2" value="0.0011530207231164166" />
-      <entry key="H4" value="0.03689903105609731" />
-      <entry key="D1" value="2.012149379302341" />
-      <entry key="W1" value="5.108864086000202" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="4.225315114005E-312" />
+      <entry key="M10" value="2.0555571298326885E-156" />
+      <entry key="M15" value="1.6166637525633617E-104" />
+      <entry key="M30" value="1.2714809289028797E-52" />
+      <entry key="H1" value="1.1276003391109593E-26" />
+      <entry key="H2" value="1.0636089805565043E-13" />
+      <entry key="H4" value="3.5439485099577395E-7" />
+      <entry key="D1" value="0.2933631943718297" />
+      <entry key="W1" value="3.8802473160231252" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.4475125354639932" />
-      <entry key="MS500" value="0.8529298014289414" />
-      <entry key="S2" value="1.1566049774724112" />
-      <entry key="S5" value="1.5051359786267924" />
-      <entry key="S10" value="1.7138562502752581" />
-      <entry key="S30" value="1.8943773744658376" />
-      <entry key="S60" value="1.945790136296351" />
-      <entry key="M2" value="1.9725358764100613" />
-      <entry key="M5" value="1.9889268915232268" />
-      <entry key="M10" value="1.9944487635554982" />
-      <entry key="M15" value="1.996295905115478" />
-      <entry key="M30" value="1.998146399205018" />
-      <entry key="H1" value="1.9996681729692607" />
-      <entry key="H2" value="2.0594604449453087" />
-      <entry key="H4" value="2.7730047374609748" />
-      <entry key="D1" value="17.855159613847757" />
-      <entry key="W1" value="39.59465233079354" />
+      <entry key="MS100" value="0.8408964152537146" />
+      <entry key="MS500" value="0.9659363289248455" />
+      <entry key="S2" value="0.9913730874626621" />
+      <entry key="S5" value="0.9965402628278678" />
+      <entry key="S10" value="0.9982686325973925" />
+      <entry key="S30" value="0.9994225441413808" />
+      <entry key="S60" value="0.9997112303767427" />
+      <entry key="M2" value="0.9998556047633792" />
+      <entry key="M5" value="0.9999422394031608" />
+      <entry key="M10" value="0.9999711192845325" />
+      <entry key="M15" value="0.9999807460970099" />
+      <entry key="M30" value="0.9999903730021654" />
+      <entry key="H1" value="0.9999951864894978" />
+      <entry key="H2" value="0.9999975936163569" />
+      <entry key="H4" value="1.0000446406514467" />
+      <entry key="D1" value="3.8948062415992983" />
+      <entry key="W1" value="32.5916716475022" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -115,40 +110,46 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.02_prepare_predictand.executor": "Run",
-    "Python.临时-SVD分解全部年份.executor": "Run",
-    "Python.局地环流-次季节回归-全球.executor": "Run",
-    "Python.局地环流-次季节回归-局地.executor": "Run",
-    "Python.局地环流-次季节回归-局地同期.executor": "Run",
-    "Python.局地环流-次季节回归-局地热力诊断.executor": "Run",
-    "Python.局地环流-次季节回归-局地热力诊断时间线图.executor": "Run",
-    "Python.局地环流-次季节回归-局地辐射通量诊断时间线图.executor": "Run",
-    "Python.逐日EHCI功率谱绘图-合成.executor": "Run",
-    "RunOnceActivity.MCP Project settings loaded": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "master",
-    "last_opened_file_path": "/Volumes/TiPlus7100/code/work/Meteorological/p6-次季节-大论文",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "reference.idesettings.debugger.python",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.02_prepare_predictand.executor&quot;: &quot;Run&quot;,
+    &quot;Python.临时-SVD分解全部年份.executor&quot;: &quot;Run&quot;,
+    &quot;Python.局地环流-次季节回归-全球.executor&quot;: &quot;Run&quot;,
+    &quot;Python.局地环流-次季节回归-局地.executor&quot;: &quot;Run&quot;,
+    &quot;Python.局地环流-次季节回归-局地同期.executor&quot;: &quot;Run&quot;,
+    &quot;Python.局地环流-次季节回归-局地热力诊断.executor&quot;: &quot;Run&quot;,
+    &quot;Python.局地环流-次季节回归-局地热力诊断时间线图.executor&quot;: &quot;Run&quot;,
+    &quot;Python.局地环流-次季节回归-局地热力诊断时间线图_修正版.executor&quot;: &quot;Run&quot;,
+    &quot;Python.局地环流-次季节回归-局地辐射通量诊断时间线图.executor&quot;: &quot;Run&quot;,
+    &quot;Python.局地环流-次季节回归-局地辐射通量诊断时间线图_修正版.executor&quot;: &quot;Run&quot;,
+    &quot;Python.局地环流-次季节回归-局地辐射通量诊断时间线图_含四项通量总和.executor&quot;: &quot;Run&quot;,
+    &quot;Python.局地环流-次季节回归-温度异常与辐射通量_直接对比.executor&quot;: &quot;Run&quot;,
+    &quot;Python.数据下载.executor&quot;: &quot;Run&quot;,
+    &quot;Python.逐日EHCI功率谱绘图-合成.executor&quot;: &quot;Run&quot;,
+    &quot;Python.逐日多变量数据读取.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Volumes/TiPlus7100/code/work/Meteorological/p6-次季节-大论文&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;reference.idesettings.debugger.python&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/Meteorological/p6-次季节-大论文" />
     </key>
   </component>
-  <component name="RunManager" selected="Python.局地环流-次季节回归-局地同期">
+  <component name="RunManager" selected="Python.局地环流-次季节回归-全球">
     <configuration name="局地环流-次季节回归-全球" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="work" />
       <option name="ENV_FILES" value="" />
@@ -166,6 +167,31 @@
       <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
       <option name="RUN_TOOL" value="" />
       <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Meteorological/p6-次季节-大论文/局地环流-次季节回归-全球.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="局地环流-次季节回归-局地热力诊断时间线图_修正版" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="work" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Meteorological/p6-次季节-大论文" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Meteorological/p6-次季节-大论文/局地环流-次季节回归-局地热力诊断时间线图_修正版.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -274,12 +300,135 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
+    <configuration name="局地环流-次季节回归-局地辐射通量诊断时间线图_修正版" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="work" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Meteorological/p6-次季节-大论文" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Meteorological/p6-次季节-大论文/局地环流-次季节回归-局地辐射通量诊断时间线图_修正版.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="局地环流-次季节回归-局地辐射通量诊断时间线图_含四项通量总和" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="work" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Meteorological/p6-次季节-大论文" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Meteorological/p6-次季节-大论文/局地环流-次季节回归-局地辐射通量诊断时间线图_含四项通量总和.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="局地环流-次季节回归-温度异常与辐射通量_直接对比" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="work" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Meteorological/p6-次季节-大论文" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Meteorological/p6-次季节-大论文/局地环流-次季节回归-温度异常与辐射通量_直接对比.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="数据下载" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="work" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Meteorological/p4" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Meteorological/p4/数据下载.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="逐日多变量数据读取" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="work" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Meteorological/p4" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Meteorological/p4/逐日多变量数据读取.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Python.局地环流-次季节回归-局地同期" />
-        <item itemvalue="Python.局地环流-次季节回归-局地辐射通量诊断时间线图" />
-        <item itemvalue="Python.局地环流-次季节回归-局地热力诊断时间线图" />
-        <item itemvalue="Python.局地环流-次季节回归-局地热力诊断" />
+        <item itemvalue="Python.数据下载" />
+        <item itemvalue="Python.局地环流-次季节回归-局地热力诊断时间线图_修正版" />
         <item itemvalue="Python.局地环流-次季节回归-全球" />
       </list>
     </recent_temporary>
@@ -308,7 +457,13 @@
       <workItem from="1788509155782" duration="6115000" />
       <workItem from="1789363969868" duration="540000" />
       <workItem from="1789364757926" duration="251000" />
-      <workItem from="1789883355560" duration="69189000" />
+      <workItem from="1789883355560" duration="69262000" />
+      <workItem from="1791522579446" duration="7710000" />
+      <workItem from="1791895013669" duration="1956000" />
+      <workItem from="1792123994905" duration="18177000" />
+      <workItem from="1792497214968" duration="4054000" />
+      <workItem from="1793347596124" duration="7485000" />
+      <workItem from="1793851496613" duration="17000" />
     </task>
     <task id="LOCAL-00001" summary="upupup">
       <option name="closed" value="true" />
@@ -318,7 +473,15 @@
       <option name="project" value="LOCAL" />
       <updated>1788366286160</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="upupup">
+      <option name="closed" value="true" />
+      <created>1790146449824</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1790146449824</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -341,9 +504,11 @@
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/work$02_prepare_predictand.coverage" NAME="02_prepare_predictand 覆盖结果" MODIFIED="1790044968628" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Meteorological/p6-次季节-大论文" />
+    <SUITE FILE_PATH="coverage/work$.coverage" NAME="逐日多变量数据读取 覆盖结果" MODIFIED="1793589092321" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Meteorological/p4" />
     <SUITE FILE_PATH="coverage/work$_SVD.coverage" NAME="临时-SVD分解全部年份 覆盖结果" MODIFIED="1788261289671" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Meteorological/p4" />
     <SUITE FILE_PATH="coverage/work$EHCI_.coverage" NAME="逐日EHCI功率谱绘图-合成 覆盖结果" MODIFIED="1789907838044" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Meteorological/p6-次季节-大论文" />
     <SUITE FILE_PATH="coverage/work$__.coverage" NAME="局地环流-次季节回归-局地同期 覆盖结果" MODIFIED="1790132168000" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Meteorological/p6-次季节-大论文" />
+    <SUITE FILE_PATH="coverage/work$___.coverage" NAME="局地环流-次季节回归-局地热力诊断时间线图_修正版 覆盖结果" MODIFIED="1792496372003" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Meteorological/p6-次季节-大论文" />
   </component>
   <component name="github-copilot-workspace">
     <instructionFileLocations>

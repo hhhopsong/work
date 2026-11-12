@@ -9,7 +9,7 @@ import xarray as xr
 
 # ========= 你的目录 =========
 DATA = r"/volumes/TiPlus7100/data"
-DATA_DIR = fr"{DATA}/ERA5/daily/slp_tpp_rad_tcc_eva_peva"
+DATA_DIR = fr"{DATA}/ERA5/daily/uvwztSh"
 # ==========================
 
 
