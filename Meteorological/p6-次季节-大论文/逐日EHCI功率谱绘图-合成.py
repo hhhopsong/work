@@ -1356,7 +1356,7 @@ def plot_spectrum_fields(
 
     color_levels = np.linspace(
         0.0,
-        color_vmax,
+        0.6,
         16,
     )
 
